@@ -1,6 +1,6 @@
 # Hi, I'm Collins👋
 
-### AI / ML Engineer | Data Science | Agentic Systems | Ex-Manufacturing Operations Lead
+### AI / ML Engineer | Data Science | Agentic Systems | Operations Lead
 
 I build AI systems that solve operational problems. After four years leading production, quality and maintenance in regulated manufacturing, I moved into data science and AI engineering. I now build LLM-powered agents, RAG pipelines and APIs grounded in how real operations actually run.
 
