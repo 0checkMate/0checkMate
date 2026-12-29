@@ -10,6 +10,9 @@ I build AI systems that solve operational problems. After four years in food man
 
 ## 🔭 What I Build
 
+**Titanic Survival Prediction** · Python, Pandas, Scikit-learn
+A soft-voting blend of logistic regression, random forest and gradient boosting, with features tested by paired ablation. It scored 83.3–83.6% in repeated stratified cross-validation (majority-class baseline: 61.6%) and 0.77511 on the Kaggle public leaderboard. [View repo](https://github.com/0checkMate/titanic)
+
 **Agentic Operations Platform** · *Python, Odoo, LLM agents*
 An ERP sidecar with specialised agents for maintenance, root-cause analysis and CAPA, traceability and procurement. [View Repo](https://github.com/0checkMate/agentic-ops)
 
