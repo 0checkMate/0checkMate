@@ -1,8 +1,8 @@
 # Hi, I'm Collins👋
 
-### AI / ML Engineer | Data Science | Agentic Systems | Operations Lead
+### AI / ML Engineering | Data Science | Agentic Systems | Operations Lead
 
-I build AI systems that solve operational problems. After four years leading production, quality and maintenance in regulated manufacturing, I moved into data science and AI engineering. I now build LLM-powered agents, RAG pipelines and APIs grounded in how real operations actually run.
+I build AI systems that solve operational problems. After four years in food manufacturing, spanning quality assurance and, most recently, leadership of production, maintenance and quality, I am moving into data science and AI engineering. I now build LLM-powered agents, RAG pipelines and APIs grounded in how real operations actually run.
 
 📍 Nairobi, Kenya · 🎓 BSc, University of Nairobi - Food Science and Technology · Data Science & Machine Learning - RITA Africa · 🌍 Open to remote and freelance AI/ML work
 
@@ -39,7 +39,7 @@ A full-stack web portal built and deployed end to end. [View repo](#)
 
 **APIs and Backend:** FastAPI · REST APIs · Tavily · Gemini API
 
-**Engineering Practice:** Git · GitHub · Linux/WSL · CI/CD · Evaluation and Observability · Cloud Deployment (Render)
+**Engineering Practice:** Git · GitHub · Linux(Ubuntu) · CI/CD · Evaluation and Observability · Cloud Deployment (Render)
 
 ---
 
@@ -48,7 +48,7 @@ A full-stack web portal built and deployed end to end. [View repo](#)
 I understand the operations that AI is meant to improve:
 
 - **Production and maintenance:** planning, preventive maintenance schedules, spare-parts management, contractor oversight
-- **Quality and compliance:** root-cause analysis, CAPA, traceability, SOP development, regulatory audits (KEBS, KRA EGMS)
+- **Quality and compliance:** root-cause analysis, CAPA, traceability, SOP development, regulatory audits (KEBS, Halal, KRA EGMS)
 - **Cross-functional leadership:** production, maintenance and quality functions reporting to me
 
 This lets me design AI systems around real workflows and failure modes, not just datasets.
